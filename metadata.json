@@ -1,0 +1,5 @@
+{
+  "name": "BananaHeroes",
+  "description": "BananaHeroes is an application to improve medication adherence by generating motivational images of a user's chosen heroes. The user uploads photos, enters their medication details, and the app creates personalized, encouraging images and messages for each dose.",
+  "requestFramePermissions": []
+}
